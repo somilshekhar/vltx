@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VLTX Streetwear | Beyond Limits</title>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Bebas Neue for Headings, Barlow for Body -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;700&amp;family=Bebas+Neue&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            vltxBlack: '#0A0A0A',
+            vltxCrimson: '#FF2D55',
+            vltxCyan: '#00C2FF',
+          },
+          fontFamily: {
+            heading: ['"Bebas Neue"', 'sans-serif'],
+            body: ['"Barlow"', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-typography">
+    .text-ghost {
+      -webkit-text-stroke: 1px black;
+      color: transparent;
+    }
+    .text-ghost-white {
+      -webkit-text-stroke: 1px white;
+      color: transparent;
+    }
+    h1, h2, h3 {
+      letter-spacing: 0.05em;
+    }
+  </style>
+<style data-purpose="marquee-animation">
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: 200%;
+      animation: scroll 20s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-white text-vltxBlack font-body overflow-x-hidden">
+<!-- BEGIN: Navigation -->
+<nav class="sticky top-0 z-50 bg-white border-b border-gray-100 px-6 py-4 flex justify-between items-center" data-purpose="main-navigation">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-heading font-bold tracking-tighter flex items-center gap-2" href="#">
+<span class="text-vltxCrimson">✦</span> VLTX
+      </a>
+<div class="hidden md:flex gap-6 text-sm font-bold uppercase tracking-widest">
+<a class="hover:text-vltxCrimson transition" href="#">Style</a>
+<a class="hover:text-vltxCrimson transition" href="#">Drops</a>
+<a class="hover:text-vltxCrimson transition" href="#">Collabs</a>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button aria-label="Search" class="hover:text-vltxCrimson">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<button aria-label="Cart" class="relative hover:text-vltxCrimson">
+<svg class="h-5 w-5" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span class="absolute -top-2 -right-2 bg-vltxCrimson text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">0</span>
+</button>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 min-h-[80vh] items-center border-b border-gray-200" data-purpose="hero-banner">
+<div class="p-12 md:p-24 flex flex-col justify-center">
+<p class="uppercase tracking-[0.3em] text-xs font-bold mb-4">Fashion Trend 2024</p>
+<h1 class="text-7xl md:text-9xl font-heading leading-none mb-2">BEYOND</h1>
+<h1 class="text-7xl md:text-9xl font-heading leading-none text-ghost mb-8 uppercase">LIMITS</h1>
+<p class="max-w-md text-gray-500 mb-8 leading-relaxed">
+        From everyday essentials to statement pieces, our fashion is crafted to inspire confidence and individuality.
+      </p>
+<a class="inline-flex items-center gap-4 px-8 py-4 border border-vltxBlack font-bold uppercase tracking-widest hover:bg-vltxBlack hover:text-white transition group w-fit" href="#">
+        Shop the Drop
+        <span class="group-hover:translate-x-2 transition-transform">→</span>
+</a>
+<p class="mt-12 text-[10px] tracking-[0.5em] text-gray-400 uppercase">Elevated Trends. Define your own style.</p>
+</div>
+<div class="h-full bg-vltxBlack relative overflow-hidden">
+<!-- High-energy neon photography implied -->
+<img alt="Man in neon patchwork bomber" class="w-full h-full object-cover grayscale-[20%] brightness-75" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpvYxH7r-mznAER7y8RA7Tgvxp2g_hi5PrxSRYETv00FLPKbuSO-J-TQjDKN22I2KwFdwSg1mHO9Y8eYCXENjikUMvFdrmsGw5J1gJwzo2PFt6s3bGTN6_GY3sq0jE3X5YTy0MSO4W2aMDx6A4fjylxA0qLv-CGJAvgpH_yxXYQFU0w0aCqg_iDT94LbFvh74YI8sG9S5khx9VrRqFolGdYYPu_cE74UMQ8MWM6ml9HDNAdiIz3HghYeeR7uD_ePAjwCsUQs_c4KL8"/>
+<div class="absolute bottom-6 right-6 bg-orange-500 text-white text-[10px] font-bold px-2 py-1 uppercase tracking-tighter">Limited Edition</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: Mission Statement -->
+<section class="py-24 px-6 text-center max-w-4xl mx-auto" data-purpose="mission-statement">
+<h2 class="text-3xl md:text-5xl font-bold leading-tight">
+      We are an independent fashion label built to <span class="relative">challenge the ordinary<svg class="absolute -bottom-2 left-0 w-full" height="8" preserveaspectratio="none" viewbox="0 0 100 8"><path d="M0 5 Q 50 10 100 5" fill="transparent" stroke="#FF2D55" stroke-width="2"></path></svg></span> and rewrite your wardrobe from scratch.
+    </h2>
+</section>
+<!-- END: Mission Statement -->
+<!-- BEGIN: Marquee Ticker -->
+<div class="bg-vltxBlack py-4 overflow-hidden border-y border-gray-800" data-purpose="marquee">
+<div class="animate-marquee whitespace-nowrap text-white font-heading text-xl tracking-[0.4em] uppercase">
+<span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span>
+<span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span><span class="px-8">✦ VLTX</span>
+</div>
+</div>
+<!-- END: Marquee Ticker -->
+<!-- BEGIN: Category Split -->
+<section class="grid grid-cols-1 md:grid-cols-2" data-purpose="category-split">
+<div class="p-12 md:p-24 flex flex-col justify-center">
+<div class="space-y-4">
+<a class="block text-4xl md:text-6xl font-heading hover:text-vltxCrimson transition border-b border-gray-100 pb-4" href="#">OUTWEAR</a>
+<a class="block text-4xl md:text-6xl font-heading hover:text-vltxCrimson transition border-b border-gray-100 pb-4" href="#">STREET SETS</a>
+<a class="block text-4xl md:text-6xl font-heading hover:text-vltxCrimson transition border-b border-gray-100 pb-4" href="#">STATEMENT PIECES</a>
+</div>
+<a class="mt-12 text-vltxCyan font-heading text-4xl hover:underline underline-offset-8" href="#">TREND NOW</a>
+</div>
+<div class="bg-vltxBlack aspect-square md:aspect-auto">
+<img alt="Woman in moto jacket" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAp52sPwSenUTYFMMGnc6o57YI-zCmW7X2-0Pdcrmh-c0Mx5QmnKTNZqUHcNmFr5OXy6h5wUBI4p7qrUCfygcaw9WoLAMv3Eg2vd9etHgsODiuydJA6KipQ0ToIwjpSLvAVUy-XzygkeZWXaWGIE53oTtR3vj9RIT1kf3HoU_k9Y5e6tp6XjxrgnHsA_BYbfgD-3_METNUQxBVgbYCyN2Q-sZcAjNqM5JQzn50eM0a456SZdz7mWcXqwVfssMwHyHlhtCozeQv8_m9"/>
+</div>
+</section>
+<!-- END: Category Split -->
+<!-- BEGIN: Testimonial -->
+<section class="grid grid-cols-1 md:grid-cols-2 items-center" data-purpose="testimonial">
+<div class="aspect-square bg-gray-100">
+<img alt="Woman in lavender blazer" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgupejOcNnyynFw69Svk7qvAWCCtUncKX1dg7E8TY_2ZWknxYvBBMXWFxnZLonUV4kzGpAhMkcxj0UVS2VNxD-Ovm8p7lxKWNfpD0tL_hvostNbM4hjcls0tSSZVxhZ18aPCzeORRg8IDxPwtbLZ1FaTE_8UhGaZk_qs0VUsVgS_ECuWMlzi6uh2KBgXTIGX6JRcL2Lo2T9fadEirnC5cUgE83GKzASpkXItxsfNm_a41dRHsgqNcyf2ipywCocYUvu5qSiosL_LAD"/>
+</div>
+<div class="p-12 md:p-24">
+<p class="text-xs uppercase tracking-widest text-vltxCrimson mb-6">✦ Fashion</p>
+<blockquote class="text-3xl md:text-5xl font-bold leading-tight mb-8">
+        "The Quality Blew Me Away. Found A Brand That Feels Luxurious Yet Affordable."
+      </blockquote>
+<div class="text-sm font-bold uppercase tracking-widest">
+        Kieran T. — London
+      </div>
+</div>
+</section>
+<!-- END: Testimonial -->
+<!-- BEGIN: Video Banner -->
+<section class="relative bg-vltxBlack h-[600px] flex items-center justify-center text-white overflow-hidden" data-purpose="video-banner">
+<img alt="Background atmosphere" class="absolute inset-0 w-full h-full object-cover opacity-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy510_DIYl91XyzbOD1qVGCuPWAL7SHtkM42GI4DfPmWSWXQV2Nho3vnfjRh5i9hwx4zGbSK6UnvDvdtFa4vGzY8aZltjAHB2d1dqFFtuQTe8zvUJDaMowSXLbULtq6e0WsssDHGBoLKWaknDsktvb-x-pO9Hjv0Z0j_CPIKxnA-jXzJE_z852NhQCQT_fcqfJxQehS95HUcR5YpBqpR1lAjxM6GoWrumhHolQRejOwyXEJPawdmINy_2M7yY9635k5EM7mDc-txYG"/>
+<div class="relative z-10 text-center px-6">
+<p class="text-xs uppercase tracking-[0.4em] mb-4">Curated Collections 2024</p>
+<h2 class="text-5xl md:text-7xl font-heading mb-8">Discover drops built to turn heads</h2>
+<button class="w-20 h-20 rounded-full border border-vltxCyan flex items-center justify-center hover:bg-vltxCyan transition group">
+<svg class="h-8 w-8 text-vltxCyan group-hover:text-vltxBlack ml-1" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7z"></path></svg>
+</button>
+</div>
+<div class="absolute bottom-10 right-10">
+<h3 class="text-ghost-white text-6xl md:text-8xl font-heading opacity-30">NEW DROPS</h3>
+</div>
+</section>
+<!-- END: Video Banner -->
+<!-- BEGIN: Products Grid -->
+<section class="py-24 px-6 md:px-12" data-purpose="product-list">
+<div class="flex justify-between items-end mb-12">
+<div>
+<p class="text-xs uppercase tracking-widest text-gray-400 mb-2">Curated Collections 2024</p>
+<h2 class="text-6xl font-heading text-ghost">TRENDS</h2>
+</div>
+<a class="text-xs font-bold uppercase tracking-widest hover:text-vltxCrimson flex items-center gap-2" href="#">View All <span>+</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<div class="group" data-purpose="product-card">
+<div class="relative bg-gray-100 aspect-[4/5] overflow-hidden mb-4">
+<img alt="Volt Puffer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNXM2jIfm7sK51deFdMA690O2ZQEv4CprXQUFFBPNVkPpZUNrwA9GejPEw6AQ_wysginCB9nAlOk22sdhu7SYSvyWJm_N9_O6xuK-4Eog7iOT64GUCz95gFtP9E4YdHvqCF9uAQ4v_KmXkPWyP2OujqfO4oXwWw7ZEhtplNrRQS2I9mWzuWu_c6_dYIG34NjBwcBMBlCP-6AJgOXWfzGVViwxJKSgvcBKXCdn8DYWsZjoCs7Kfgnbu2aUbda3cSEmsgIC0z6O88n4D"/>
+<div class="absolute top-4 left-4 bg-vltxBlack text-white text-[10px] px-3 py-1 uppercase font-bold">Bestseller</div>
+</div>
+<h3 class="font-bold text-lg">Volt Puffer Jacket</h3>
+<p class="text-sm text-gray-500">$189.00</p>
+</div>
+<!-- Product Card 2 -->
+<div class="group" data-purpose="product-card">
+<div class="relative bg-gray-100 aspect-[4/5] overflow-hidden mb-4">
+<img alt="Spectrum Set" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmj3spaeuNsgJ69dRYSCbaoM1JJZB6e1bXUaNsoVBCgx7RrlF2-vtTFpUmF9nBZN9Yyo0ITdJm3JDBmgCn1qglif-sYF8kp_W2IkTBYtvyzn15Su9emSWulbVg7o11MoaPfAyyZ9bkH9xrlQ77lStHDx1HpVyJa9t247nmHowm1gmqQFRrrszxCUbbS5FylA9GqWjd3DL3KFXt1IQqCwlPQTN_TZrE8A2oNL-6GzWB2DhdjoLrMiVX90Xuk8gEx8wtmRXeDWZynSew"/>
+<div class="absolute top-4 left-4 bg-vltxCyan text-white text-[10px] px-3 py-1 uppercase font-bold">New</div>
+</div>
+<h3 class="font-bold text-lg">Spectrum Street Set</h3>
+<p class="text-sm text-gray-500">$245.00</p>
+</div>
+<!-- Product Card 3 -->
+<div class="group" data-purpose="product-card">
+<div class="relative bg-gray-100 aspect-[4/5] overflow-hidden mb-4">
+<img alt="Shadow Knit" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA3FqcUjCG0L9mE62QCg2YmgC2ir0yI5ardvJEgQJlEb31j45uJquEVI-rTQGyf0amI-3kkTgJpJ341mHpyCf4L6zTXWIkJL2JXo6RZIbS72gt_9cxZdGeEiWwZttDEFBLR77iZlXogL2Zk8fFEFForPc3kgR5VFh0hIM2N2SSx49VYLXi1WZ7r7we5MV_86C782MOiGxgDkC3xjHxy4V5HA_mJsmSshvSNlr9HXnwAYnwPv-JljzBEvNfHQjcbG0rtIf5QL30OqUg"/>
+<div class="absolute top-4 left-4 bg-vltxCrimson text-white text-[10px] px-3 py-1 uppercase font-bold">Essential</div>
+</div>
+<h3 class="font-bold text-lg">Minimal Shadow Knit</h3>
+<p class="text-sm text-gray-500">$79.00</p>
+</div>
+</div>
+</section>
+<!-- END: Products Grid -->
+<!-- BEGIN: Style Inspiration -->
+<section class="py-24" data-purpose="style-gallery">
+<div class="px-6 text-right mb-12">
+<h2 class="text-7xl md:text-9xl font-heading leading-none">STYLE</h2>
+<h2 class="text-7xl md:text-9xl font-heading leading-none text-ghost">INSPIRATION</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 px-4">
+<!-- Large Grid Item -->
+<div class="row-span-2">
+<img alt="Full look" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY7IVq1_zGwG_r7PjDZ-Rsng-XQQGnqYYD7r7mXxPwzCoydq01kZO0W5GDzmD4B7rQwsUgG85rKTQdNTB_QihGNv2cSW3mHGRUHY_6S-sZrKlJfNeevSjkqGYXWO4zvNqx3u1zucyPVc5OcC9yzKzmVhbpUsjt4cYSKwcSEvmxe0KP-eum3diJu-Q393yFV6M4MHKiqe9RhOBdD6xRSYlYwyotbAF7QtRe0AJuuVsp17GK1YPeN-x4YQXHFywAV3fEe0dvB3KryX5c"/>
+</div>
+<!-- Right Side Stack -->
+<div class="grid grid-cols-2 gap-4">
+<img alt="Style Detail" class="w-full aspect-[4/5] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3-zxMkPcQKehR8Q-5mONpmJRrGxAyLQAU2h2kpcL0J3NFahzej2sAs0FJLmuG6LiQclhbvN5u8EAk-ciwJ-ngSgNuDxbkRbFM9MmefvkwJWHXOhJG8-76XvuQGPCGhzZdyvVWlppZaQ_Bm_1_tQyLRcUVWj0dEoet6P0blX1DM8GY9O9QC65vjSbuBMDrG2mAvWQPJy3LuZ8-UVX5m8pC_yzDfMs4RiuAq1LijxypqKr7nLRfsoZ-AqhksjbisQD2zeCTnqKIhkDE"/>
+<img alt="Style Detail" class="w-full aspect-[4/5] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7j9YULJNtajPErBQ5mmcgzMXldrSHVGMxHqYIr_MygaCfFBPdW2w3Phj2b1msyIOPgtuq7knDX1-1naBJ1HKFHfHC7Ky-GgD9AVTG7f2Lh7Cw1gsym3_OJt_7LhAEydMx670KELsGY69G-Kk4VMeRbXo0zpYFkCEhk9ODrb0W6uQ22yNPA3zIzlWklTGqeTucT6gjk413s9T5vSm1O-7mfXpor_ApuUXs6sYFVRVIq9uok9k9QMbbrXy_mXtvOdl-hnkV7CHmIPG6"/>
+</div>
+<!-- Cyan CTA Box -->
+<a class="bg-vltxCyan hover:bg-black hover:text-white transition-colors duration-500 p-12 flex items-center justify-center text-center group" href="#">
+<span class="text-3xl font-heading uppercase tracking-widest flex items-center gap-4">
+          Shop The Look <span class="group-hover:translate-x-4 transition-transform">→</span>
+</span>
+</a>
+</div>
+</section>
+<!-- END: Style Inspiration -->
+<!-- BEGIN: Footer -->
+<footer class="bg-vltxBlack text-white pt-24 pb-12 px-6 md:px-12" data-purpose="main-footer">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-24">
+<div>
+<a class="text-2xl font-heading font-bold tracking-tighter flex items-center gap-2 mb-6" href="#">
+<span class="text-vltxCrimson">✦</span> VLTX
+        </a>
+<p class="text-xs text-gray-500 leading-loose max-w-xs">
+          Born from a passion for creativity and quality. Monde is here to make fashion effortless and inspiring.
+        </p>
+</div>
+<div>
+<h4 class="text-[10px] font-bold uppercase tracking-[0.3em] text-gray-500 mb-8">Shop</h4>
+<ul class="space-y-4 text-sm font-bold uppercase tracking-widest">
+<li><a class="hover:text-vltxCyan" href="#">Men's Wear</a></li>
+<li><a class="hover:text-vltxCyan" href="#">Women's Wear</a></li>
+<li><a class="hover:text-vltxCyan" href="#">Accessories</a></li>
+<li><a class="hover:text-vltxCyan" href="#">New Arrivals</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[10px] font-bold uppercase tracking-[0.3em] text-gray-500 mb-8">Company</h4>
+<ul class="space-y-4 text-sm font-bold uppercase tracking-widest">
+<li><a class="hover:text-vltxCyan" href="#">About Us</a></li>
+<li><a class="hover:text-vltxCyan" href="#">Careers</a></li>
+<li><a class="hover:text-vltxCyan" href="#">Press</a></li>
+<li><a class="hover:text-vltxCyan" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-[10px] font-bold uppercase tracking-[0.3em] text-gray-500 mb-8">Follow</h4>
+<ul class="space-y-4 text-sm font-bold uppercase tracking-widest">
+<li><a class="hover:text-vltxCrimson" href="#">Instagram</a></li>
+<li><a class="hover:text-vltxCrimson" href="#">TikTok</a></li>
+<li><a class="hover:text-vltxCrimson" href="#">Pinterest</a></li>
+<li><a class="hover:text-vltxCrimson" href="#">Twitter</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-600 uppercase tracking-widest gap-4">
+<p>© 2024 VLTX. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-white" href="#">Privacy</a>
+<a class="hover:text-white" href="#">Terms</a>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>
